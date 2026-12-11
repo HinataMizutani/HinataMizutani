@@ -2,20 +2,11 @@
 
 <img src="./banner-dark.svg" alt="Hinata Mizutani — Portfolio" width="100%">
 
-情報系専門学生。Webサービスや業務システム側の開発に興味があり、  
-認証・権限・DB・API・テストまで含めたWebアプリを作っています。
+<img src="./profile-card.svg" alt="About / Tech Stack" width="100%">
 
 </div>
 
 ---
-
-## About
-
-大手メガベンチャーのシステムエンジニアを目指しています。ゲーム業界にも興味がありますが、ゲーム自体のコーディングではなく、ITエンジニアとしての仕事を希望しています。
-
-そのため、ポートフォリオではJava / Spring BootとReact / TypeScriptを軸に、認証・権限、状態遷移、API、テストまで含めたWebアプリを開発しています。
-
-<img src="./tech-stack.svg" alt="Tech Stack" width="100%">
 
 ## Featured Project
 
