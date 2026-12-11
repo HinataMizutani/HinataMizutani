@@ -11,7 +11,7 @@
 
 ## Tech Stack
 
-|  |  |
+| Category | Stack |
 | --- | --- |
 | **Backend** | Java / Spring Boot / PostgreSQL |
 | **Frontend** | React / TypeScript / HTML / CSS |
