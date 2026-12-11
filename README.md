@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner-dark.svg" alt="Hinata Mizutani — Portfolio" width="100%">
+<img src="./banner.svg" alt="Hinata Mizutani — Portfolio" width="100%">
 
 <img src="./profile-card.svg" alt="About / Tech Stack" width="100%">
 
