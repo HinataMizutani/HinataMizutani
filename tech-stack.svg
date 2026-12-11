@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" role="img" aria-label="Tech Stack">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B211A"/><stop offset="1" stop-color="#1A1410"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#D9A05B" stop-opacity="0.20"/><stop offset="1" stop-color="#D9A05B" stop-opacity="0"/></radialGradient>
+<style>.fade{opacity:0;animation:in .7s ease forwards}@keyframes in{to{opacity:1}}</style></defs>
+<rect width="1600" height="600" rx="18" fill="url(#bg)"/><rect width="1600" height="600" rx="18" fill="url(#glow)"/>
+<rect x="1" y="1" width="1598" height="598" rx="17" fill="none" stroke="#4A3A2E" stroke-width="2"/>
+<text x="72" y="92" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="26" letter-spacing="8" fill="#D9A05B">TECH STACK</text>
+<line x1="72" y1="122" x2="1528" y2="122" stroke="#4A3A2E" stroke-width="1.5"/>
+<text x="72" y="182" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" letter-spacing="5" fill="#B09E8C">BACKEND</text>
+<g class="fade" style="animation-delay:0.12s">
+        <rect x="72" y="198" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(112,238)"><g fill="none" stroke="#E76F00" stroke-width="3" stroke-linecap="round">
+        <path d="M-6,-20 C-10,-14 -2,-12 -6,-6"/><path d="M4,-20 C0,-14 8,-12 4,-6"/>
+        <path d="M-16,-1 h30 l-3,13 a5,5 0 0 1 -5,4 h-14 a5,5 0 0 1 -5,-4 z" fill="#E76F00" stroke="none"/>
+        <path d="M14,2 h4 a5,5 0 0 1 0,10 h-5"/></g></g>
+        <text x="176" y="234" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">Java</text>
+        <text x="176" y="268" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">言語</text></g>
+<g class="fade" style="animation-delay:0.24s">
+        <rect x="72" y="320" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(112,360)"><path d="M14,-18 C-8,-16 -18,-4 -16,14 C-2,16 14,6 14,-18 Z" fill="#6DB33F"/>
+        <path d="M-12,12 C-4,2 4,-6 12,-14" stroke="#2B211A" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+        <text x="176" y="356" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">Spring Boot</text>
+        <text x="176" y="390" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">REST API / 認証</text></g>
+<g class="fade" style="animation-delay:0.36s">
+        <rect x="72" y="442" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(112,482)"><g fill="#7FA8C9"><circle cx="-2" cy="-4" r="15"/>
+        <path d="M8,2 q12,2 10,12 q-1,7 -8,6 q5,-8 -2,-12 z"/>
+        <path d="M-17,-8 q-6,10 2,16 l6,-4 q-6,-5 -4,-12 z"/></g>
+        <circle cx="-6" cy="-8" r="2.4" fill="#2B211A"/></g>
+        <text x="176" y="478" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">PostgreSQL</text>
+        <text x="176" y="512" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">DB設計</text></g>
+<line x1="532" y1="168" x2="532" y2="512" stroke="#4A3A2E" stroke-width="1.5"/>
+<text x="576" y="182" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" letter-spacing="5" fill="#B09E8C">FRONTEND</text>
+<g class="fade" style="animation-delay:0.48s">
+        <rect x="576" y="198" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(616,238)"><g fill="none" stroke="#61DAFB" stroke-width="2.6">
+        <ellipse rx="20" ry="8"/><ellipse rx="20" ry="8" transform="rotate(60)"/><ellipse rx="20" ry="8" transform="rotate(120)"/></g>
+        <circle r="4" fill="#61DAFB"/></g>
+        <text x="680" y="234" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">React</text>
+        <text x="680" y="268" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">画面実装</text></g>
+<g class="fade" style="animation-delay:0.60s">
+        <rect x="576" y="320" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(616,360)"><rect x="-19" y="-19" width="38" height="38" rx="5" fill="#3178C6"/>
+        <text x="10" y="13" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" font-family="Helvetica,Arial,sans-serif">TS</text></g>
+        <text x="680" y="356" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">TypeScript</text>
+        <text x="680" y="390" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">型付き開発</text></g>
+<g class="fade" style="animation-delay:0.72s">
+        <rect x="576" y="442" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(616,482)"><path d="M-18,-18 h16 l-2,30 -6,6 -6,-6 z" fill="#E34F26"/>
+        <path d="M2,-18 h16 l-2,30 -6,6 -6,-6 z" fill="#1572B6"/>
+        <text x="-10" y="8" font-size="17" font-weight="700" fill="#fff" text-anchor="middle" font-family="Helvetica,Arial,sans-serif">5</text>
+        <text x="10" y="8" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="Helvetica,Arial,sans-serif">3</text></g>
+        <text x="680" y="478" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">HTML / CSS</text>
+        <text x="680" y="512" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">マークアップ</text></g>
+<line x1="1036" y1="168" x2="1036" y2="512" stroke="#4A3A2E" stroke-width="1.5"/>
+<text x="1080" y="182" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" letter-spacing="5" fill="#B09E8C">OTHER / TOOLS</text>
+<g class="fade" style="animation-delay:0.84s">
+        <rect x="1080" y="198" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(1120,238)"><path d="M-4,-18 h10 a8,8 0 0 1 8,8 v8 h-18 z" fill="#4B8BBE"/>
+        <path d="M4,18 h-10 a8,8 0 0 1 -8,-8 v-8 h18 z" fill="#FFD43B"/>
+        <circle cx="4" cy="-12" r="2.4" fill="#2B211A"/><circle cx="-4" cy="12" r="2.4" fill="#2B211A"/></g>
+        <text x="1184" y="234" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">Python</text>
+        <text x="1184" y="268" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">スクリプト</text></g>
+<g class="fade" style="animation-delay:0.96s">
+        <rect x="1080" y="320" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(1120,360)"><g transform="rotate(45)"><rect x="-15" y="-15" width="30" height="30" rx="5" fill="#F05032"/></g>
+        <g stroke="#fff" stroke-width="3" fill="none"><path d="M-8,10 V-8 M-8,-1 q8,0 8,-7"/></g>
+        <g fill="#fff"><circle cx="-8" cy="11" r="3.4"/><circle cx="-8" cy="-9" r="3.4"/><circle cx="1" cy="-9" r="3.4"/></g></g>
+        <text x="1184" y="356" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">Git / GitHub</text>
+        <text x="1184" y="390" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">Issue駆動の開発</text></g>
+<g class="fade" style="animation-delay:1.08s">
+        <rect x="1080" y="442" width="80" height="80" rx="16" fill="#3A2C21" stroke="#4A3A2E"/>
+        <g transform="translate(1120,482)"><g fill="#2496ED">
+        <rect x="-16" y="-12" width="9" height="8"/><rect x="-5" y="-12" width="9" height="8"/><rect x="6" y="-12" width="9" height="8"/>
+        <rect x="-16" y="-2" width="9" height="8"/><rect x="-5" y="-2" width="9" height="8"/>
+        <path d="M-20,10 q22,10 42,-2 l-3,7 q-20,8 -36,1 z"/></g></g>
+        <text x="1184" y="478" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" fill="#F3E9D8">Docker</text>
+        <text x="1184" y="512" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" fill="#B09E8C">開発環境</text></g>
+</svg>
