@@ -1,27 +1,24 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=3FB950&center=true&vCenter=true&width=520&lines=%24+whoami;%3E+Hinata+Mizutani;%3E+loading+main+quest..." alt="terminal" />
-
-# Hinata Mizutani
+<img src="./github-profile-banner-layout-split.png" alt="Hinata Mizutani — Portfolio" width="100%" />
 
 情報系専門学生。Webサービスや業務システム側の開発に興味があり、  
 認証・権限・DB・API・テストまで含めたWebアプリを作っています。
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,postgres,python,git,github,docker&theme=dark" alt="Tech stack" />
-
 </div>
 
-```text
-┌─ PLAYER STATUS ────────────────────────────────────────────┐
-│  NAME     Hinata Mizutani                                  │
-│  CLASS    Web Application Developer in training            │
-│  MAIN     Java / Spring Boot                               │
-│  SUB      React / TypeScript                               │
-│  QUEST    Support Ticket System                            │
-└────────────────────────────────────────────────────────────┘
-```
+---
 
-## `> MAIN QUEST`
+## Tech Stack
+
+|  |  |
+| --- | --- |
+| **Backend** | Java / Spring Boot / PostgreSQL |
+| **Frontend** | React / TypeScript / HTML / CSS |
+| **Other** | Python |
+| **Tools** | Git / GitHub / Docker / Eclipse |
+
+## Featured Project
 
 ### [Support Ticket System](https://github.com/HinataMizutani/support-ticket-system)
 
@@ -37,11 +34,7 @@ Issueを立てて、小さく実装して、テストしてpushする流れで�
 - [ ] 詳細画面から状態を変更できるようにする
 - [ ] 担当者割り当て / コメント・社内メモ / 変更履歴
 
-## `> UNLOCKED SKILLS`
-
-`JWT認証` `権限制御` `状態遷移の設計` `REST API` `PostgreSQL` `統合テスト`
-
-## `> PLAY STYLE`
+## How I Work
 
 1. Issueで「やること」と「完了条件」を決める
 2. 1機能・1修正ごとに小さくcommitする
@@ -49,5 +42,5 @@ Issueを立てて、小さく実装して、テストしてpushする流れで�
 4. READMEに「何を作ったか」と「なぜそうしたか」を残す
 
 <div align="center">
-<sub><code>$ git commit -m "小さく作って、テストして、pushする"</code></sub>
+<sub>Thank you for visiting.</sub>
 </div>
