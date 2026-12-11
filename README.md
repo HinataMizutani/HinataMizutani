@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./github-profile-banner-layout-split.png" alt="Hinata Mizutani — Portfolio" width="100%" />
+<img src="./banner-dark.svg" alt="Hinata Mizutani — Portfolio" width="100%">
 
 情報系専門学生。Webサービスや業務システム側の開発に興味があり、  
 認証・権限・DB・API・テストまで含めたWebアプリを作っています。
