@@ -15,15 +15,7 @@
 
 そのため、ポートフォリオではJava / Spring BootとReact / TypeScriptを軸に、認証・権限、状態遷移、API、テストまで含めたWebアプリを開発しています。
 
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,react,ts,html,css,py,git,docker&theme=dark&perline=5" alt="Java, Spring Boot, PostgreSQL, React, TypeScript, HTML, CSS, Python, Git, Docker">
-
-<sub>Java / Spring Boot と React / TypeScript を中心に、REST API・JWT認証・権限制御・画面実装まで</sub>
-
-</div>
+<img src="./tech-stack.svg" alt="Tech Stack" width="100%">
 
 ## Featured Project
 
