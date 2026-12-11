@@ -17,12 +17,21 @@
 
 ## Tech Stack
 
-| Category | Stack | 主にやっていること |
-| --- | --- | --- |
-| **Backend** | Java / Spring Boot / PostgreSQL | REST API、JWT認証、権限制御、DB設計 |
-| **Frontend** | React / TypeScript / HTML / CSS | 画面実装、API連携、状態管理 |
-| **Other** | Python | スクリプト、学習用 |
-| **Tools** | Git / GitHub / Docker / Eclipse | Issue駆動の開発、こまめなcommit |
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-2B211A?style=flat-square&logo=openjdk&logoColor=F3E9D8) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-2B211A?style=flat-square&logo=springboot&logoColor=F3E9D8) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2B211A?style=flat-square&logo=postgresql&logoColor=F3E9D8)
+
+REST API、JWT認証、権限制御、DB設計
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-2B211A?style=flat-square&logo=react&logoColor=F3E9D8) ![TypeScript](https://img.shields.io/badge/TypeScript-2B211A?style=flat-square&logo=typescript&logoColor=F3E9D8) ![HTML5](https://img.shields.io/badge/HTML5-2B211A?style=flat-square&logo=html5&logoColor=F3E9D8) ![CSS](https://img.shields.io/badge/CSS-2B211A?style=flat-square&logo=css&logoColor=F3E9D8)
+
+画面実装、API連携、状態管理
+
+**Other / Tools**
+
+![Python](https://img.shields.io/badge/Python-2B211A?style=flat-square&logo=python&logoColor=F3E9D8) ![Git](https://img.shields.io/badge/Git-2B211A?style=flat-square&logo=git&logoColor=F3E9D8) ![GitHub](https://img.shields.io/badge/GitHub-2B211A?style=flat-square&logo=github&logoColor=F3E9D8) ![Docker](https://img.shields.io/badge/Docker-2B211A?style=flat-square&logo=docker&logoColor=F3E9D8) ![Eclipse](https://img.shields.io/badge/Eclipse-2B211A?style=flat-square&logo=eclipseide&logoColor=F3E9D8)
 
 ## Featured Project
 
